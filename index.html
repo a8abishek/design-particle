@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div class="w-full h-screen bg-[#e3f4fc] flex justify-center items-center">
+      <div class="w-[750px] rounded-2xl flex bg-white">
+        <!-- content -->
+        <div class="w-1/2 bg-white rounded-tl-2xl rounded-bl-2xl p-8">
+          <!-- title -->
+          <div class="flex justify-between items-center">
+            <h1 class="font-medium text-lg text-[#101f29]">
+              Mortgage Calculator
+            </h1>
+            <span
+              class="underline underline-offset-3 text-gray-500 text-sm cursor-pointer"
+              >Clear All</span
+            >
+          </div>
+          <!--content-->
+          <div class="mt-4.5">
+            <label class="text-gray-500">Mortgage Amount</label>
+            <!-- input field -->
+            <div
+              class="border flex items-center h-[35px] rounded-md border-gray-400 mt-1"
+            >
+              <div
+                class="bg-[#e4f4fa] p-2 flex justify-center items-center rounded-tl-md rounded-bl-md"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-pound-sterling-icon lucide-pound-sterling"
+                >
+                  <path d="M18 7c0-5.333-8-5.333-8 0" />
+                  <path d="M10 7v14" />
+                  <path d="M6 21h12" />
+                  <path d="M6 13h10" />
+                </svg>
+              </div>
+              <input
+                type="text"
+                class="w-full outline-none p-1.5 text-gray-500"
+              />
+            </div>
+            <!--input field 2-->
+            <div class="flex space-x-5 my-2.5">
+              <!--Mortgage term feild-->
+              <div class="w-1/2">
+                <label class="text-gray-500">Mortgage term</label>
+                <div class="flex border my-1 rounded-md border-gray-400">
+                  <input
+                    type="text"
+                    class="w-full outline-none px-1 text-gray-500"
+                  />
+                  <div
+                    class="bg-[#e4f4fa] p-1 px-1.5 text-gray-500 font-medium rounded-tr-md rounded-br-md"
+                  >
+                    Years
+                  </div>
+                </div>
+              </div>
+              <!--interest Rate feild-->
+              <div class="w-1/2">
+                <label class="text-gray-500">Mortgage term</label>
+                <div class="flex border my-1 rounded-md text-gray-500">
+                  <input
+                    type="text"
+                    class="w-full outline-none px-1 text-gray-500"
+                  />
+                  <div
+                    class="bg-[#e4f4fa] p-1 px-2.5 text-gray-500 font-bold rounded-tr-md rounded-br-md"
+                  >
+                    %
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!--input feild 3-->
+            <div class="flex flex-col gap-1">
+              <label class="text-gray-500">Mortgage Type</label>
+              <div
+                class="border py-1 px-2 border-gray-400 rounded-md mb-2 flex space-x-2"
+              >
+                <input type="radio" name="select" />
+                <span class="font-medium text-lg">Repayment</span>
+              </div>
+              <div
+                class="border py-1 px-2 border-gray-400 rounded-md mb-2 flex space-x-2"
+              >
+                <input type="radio" name="select" />
+                <span class="font-medium text-lg">Interest Only</span>
+              </div>
+            </div>
+            <!--Calculate Repayments-->
+            <button
+              class="bg-[#d9db31] py-1.5 px-6.5 mt-5 rounded-2xl font-medium cursor-pointer flex items-center gap-x-2.5"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-calculator-icon lucide-calculator"
+              >
+                <rect width="16" height="20" x="4" y="2" rx="2" />
+                <line x1="8" x2="16" y1="6" y2="6" />
+                <line x1="16" x2="16" y1="14" y2="18" />
+                <path d="M16 10h.01" />
+                <path d="M12 10h.01" />
+                <path d="M8 10h.01" />
+                <path d="M12 14h.01" />
+                <path d="M8 14h.01" />
+                <path d="M12 18h.01" />
+                <path d="M8 18h.01" />
+              </svg>
+              Calculate Repayment
+            </button>
+          </div>
+        </div>
+        <!-- container2 -->
+        <div
+          class="bg-[#133040] w-1/2 rounded-tr-2xl rounded-br-2xl rounded-bl-[70px] flex justify-center items-center flex-col"
+        >
+          <img
+            src="https://solution4-mortgage-calculator.netlify.app/Screenshot%202024-11-02%20190551.png"
+            alt="image"
+          />
+          <h1 class="text-white text-xl font-medium">Results shown here</h1>
+          <p
+            class="text-gray-400 text-[13.5px] w-[90%] font-medium mt-2 text-justify"
+          >
+            Complete the form and click"Calculate Repayments"to see what your
+            monthly Repayments would be.
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
